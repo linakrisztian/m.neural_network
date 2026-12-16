@@ -14,3 +14,5 @@ jobs:
     uses: mundialis/github-workflows/.github/workflows/third-party-licenses.yml@main
     with:
       requirements: requirements_all.txt
+    permissions:
+      contents: write
